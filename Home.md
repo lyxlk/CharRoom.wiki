@@ -4,3 +4,4 @@ Welcome to the PHPChatRoom wiki!
 
 推出的基于PHP7+Swoole+Redis+Mysql实现的实时聊天系统
 
+CharRoom单词写错了，有洁癖的自行修改
